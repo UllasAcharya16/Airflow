@@ -1,0 +1,19 @@
+[project]
+name = "airflow-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "UllasAcharya16", email = "acharyaullas69@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "apache-airflow>=3.4.1",
+]
+
+[project.scripts]
+airflow-tutorial = "airflow_tutorial:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
